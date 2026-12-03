@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.env
+.env.*
+node_modules/
+recordings/
+private-data/
+*.mp4
+*.webm
+*.task

@@ -1,0 +1,11 @@
+{
+  "name": "eshara-access-lab",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first sign-language computer vision learning prototype",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check js/app.js && node --check js/classifier.js"
+  }
+}

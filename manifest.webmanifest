@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "إشارة | ESHARA Access Lab",
+  "short_name": "إشارة",
+  "description": "مختبر عربي للتعلم والتجربة في التعرف على حركات اليد ولغات الإشارة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6f6",
+  "theme_color": "#112333",
+  "categories": ["education", "accessibility", "utilities"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
