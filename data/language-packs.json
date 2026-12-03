@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "project": "ESHARA Access Lab",
+  "notice": "Each sign language needs its own verified signs, examples, metadata and community review. These entries are pack templates, not translated vocabularies or trained models.",
+  "starterPacks": [
+    {
+      "id": "ESL",
+      "name": "Egyptian Sign Language",
+      "region": "Egypt",
+      "status": "experimental-starting-pack",
+      "dataIncluded": false
+    },
+    {
+      "id": "ASL",
+      "name": "American Sign Language",
+      "region": "United States and parts of Canada",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "BSL",
+      "name": "British Sign Language",
+      "region": "United Kingdom",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "LSF",
+      "name": "French Sign Language",
+      "region": "France",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "DGS",
+      "name": "German Sign Language",
+      "region": "Germany",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "LIBRAS",
+      "name": "Brazilian Sign Language",
+      "region": "Brazil",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "ISL-IN",
+      "name": "Indian Sign Language",
+      "region": "India",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "SA-SL",
+      "name": "Saudi Sign Language",
+      "region": "Saudi Arabia",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "JSL",
+      "name": "Japanese Sign Language",
+      "region": "Japan",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "LSE",
+      "name": "Spanish Sign Language",
+      "region": "Spain",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "AUSLAN",
+      "name": "Auslan",
+      "region": "Australia",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "NZSL",
+      "name": "New Zealand Sign Language",
+      "region": "New Zealand",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "LIS",
+      "name": "Italian Sign Language",
+      "region": "Italy",
+      "status": "template-only",
+      "dataIncluded": false
+    },
+    {
+      "id": "NGT",
+      "name": "Sign Language of the Netherlands",
+      "region": "Netherlands",
+      "status": "template-only",
+      "dataIncluded": false
+    }
+  ],
+  "sampleRecord": {
+    "label": "verified-sign-label",
+    "source": "dictionary-or-consultant-reference",
+    "signerConsent": true,
+    "frames": "12 ordered frames; each frame contains 132 numeric features in the current prototype",
+    "review": "reviewed-by-fluent-sign-language-user"
+  }
+}
